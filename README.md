@@ -35,3 +35,7 @@ Scikit-Learn Pipeline and CPU-Friendly Hyperparameter Tuning
 Test Metrics and Feature Importance Analysis
 Residual Diagnostics and Structural Interpretations
 Prediction Interface: Actual vs. Predicted Validation
+
+Demo Addition: Streamline and Gradio demo addition in file: lightgbm-recruitrestaurantvisitorforecasting-alper_demo.ipynb
+
+To make the forecasting pipeline accessible for interactive exploration and stakeholder evaluation, this project includes lightweight Streamlit (streamlit_demo.py) and Gradio (gradio_demo.py) web interfaces built directly on top of the serialized best_model pipeline (demand_model.joblib). The Streamlit dashboard allows users to select a specific restaurant (air_store_id) and target date to compare predicted versus actual visitor counts, inspect the underlying engineered features, and visualize the trailing 30-day visitor trend, while the Gradio interface provides a streamlined form for rapid single-record demand inference. Both demos can be launched locally after running the notebook's artifact export cell via streamlit run streamlit_demo.py and python gradio_demo.py.
